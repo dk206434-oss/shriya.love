@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secret Love</title>
+<style>
+body {font-family: Arial; text-align:center; padding-top:100px;}
+button {padding:15px 30px; font-size:18px;}
+</style>
+</head>
+<body>
+<h2>Click here to know a secret...</h2>
+<button onclick="firstPopup()">Open</button>
+
+<script>
+function firstPopup(){
+  let c = confirm("Check this if you're not angry anymore.");
+  if(c){
+    secondPopup();
+  }
+}
+function secondPopup(){
+  let c = confirm("Say 'I Love You' first and then check.");
+  if(c){
+    window.location.href = "secret.html";
+  }
+}
+</script>
+</body>
+</html>
